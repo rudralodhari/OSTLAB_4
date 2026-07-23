@@ -1,1 +1,10 @@
 my name is rudra lodhari
+
+I am a Computer Engineering student pursuing B.Tech through the D2D program at Marwadi University.
+I have completed my Diploma in Computer Engineering.
+I am interested in Web Development and Software Development.
+I have knowledge of HTML, CSS, JavaScript, PHP, MySQL, C, C++, Java, and Python.
+I have experience with React, Node.js, and Express.js.
+I have completed a PHP Web Development Internship.
+I enjoy learning new technologies and developing practical projects.
+My goal is to become a skilled and successful software developer.
